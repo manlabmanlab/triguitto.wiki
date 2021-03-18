@@ -1,0 +1,2 @@
+Welcome to the triguitto wiki!
+Los errores ortográficos son errores de compilación , no errores de tiempo de ejecución como ocurre con los lenguajes dinámicos como Python o JavaScript. ¡Esto te ahorrará mucho estrés más adelante! Y si escribí 'answr' en lugar de 'respuesta', el compilador es realmente agradable al respecto:# ## ### **_`hojito`_**
